@@ -32,7 +32,10 @@ chart2_40year_growth.png: 40 years of ridership growth (1985–2025)
 chart3_efficiency.png: Which line carries the most riders per km 
 
 ## Data Source
-Ridership figures are taken from Metro Railway Kolkata's 
-2024-25 Annual Report and publicly available Wikipedia data.
-
+Overall ridership & line info: [Wikipedia — Kolkata Metro](https://en.wikipedia.org/wiki/Kolkata_Metro) |
+Blue Line ridership: [Wikipedia — Blue Line](https://en.wikipedia.org/wiki/Blue_Line_(Kolkata_Metro)) |
+Green Line ridership: [Wikipedia — Green Line](https://en.wikipedia.org/wiki/Green_Line_(Kolkata_Metro)) |
+Purple Line ridership: [Wikipedia — Purple Line](https://en.wikipedia.org/wiki/Purple_Line_(Kolkata_Metro)) |
+Orange Line ridership: [Wikipedia — Orange Line](https://en.wikipedia.org/wiki/Orange_Line_(Kolkata_Metro)) |
+FY 2024-25 annual report coverage: [Construction World](https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/kolkata-metro-records-13.3-passenger-growth-in-fy-2024-25/71675) |
 
